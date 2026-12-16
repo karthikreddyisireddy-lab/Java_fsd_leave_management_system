@@ -3,8 +3,8 @@
 Employees apply for leave; managers approve or reject it. Leave balances are validated and stored in MongoDB.
 
 ## Live links
-- Frontend: _add your Vercel URL_
-- Backend: _add your Render URL_ (health check: `/api/health`)
+- Frontend: https://java-fsd-leave-management-system-1.onrender.com
+- Backend: https://java-fsd-leave-management-system-bwih.onrender.com/api/health
 
 ## Tech stack
 React, Vite, Tailwind CSS, Axios, React Router, Node.js, Express, JWT, bcrypt, MongoDB Atlas, Mongoose.
