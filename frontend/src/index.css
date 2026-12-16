@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+body { @apply bg-slate-100 text-slate-800; }
+.card { @apply rounded-xl bg-white p-5 shadow-sm; }
+.input { @apply mt-1 w-full rounded-lg border border-slate-300 p-2; }
+.btn { @apply rounded-lg bg-indigo-600 px-4 py-2 font-medium text-white hover:bg-indigo-700 disabled:opacity-50; }
